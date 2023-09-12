@@ -1,0 +1,3 @@
+You have no idea how long it took me to reach a high score of 5 in Flippy Bit and to level 5 of Cisco Binary Game: But I eventually did it, took me a little bit to understand how to do the games but once I caught on it was just a matter of how fast I was able to do it.
+<img width="1440" alt="Screenshot 2023-09-12 at 7 13 19 PM" src="https://github.com/tylerguybern/Tylerguybern/assets/143543751/dbf339aa-0119-4a47-87a8-eb386a65df97">
+<img width="1440" alt="Screenshot 2023-09-12 at 7 38 22 PM" src="https://github.com/tylerguybern/Tylerguybern/assets/143543751/0bcde484-48d8-48f6-a784-f4e0858864d7">
