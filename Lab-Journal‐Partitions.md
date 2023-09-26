@@ -1,4 +1,5 @@
 Define-
+
 file system: Defines how data is stored on a drive (some examples of file systems):
 FAT16-a file system supported by DOS and all windows versions since DOS. DOS and windows 9x have a 2GB limit. Newer windows have a 4GB limit. 
 FAT32-a file system that supports hard drives up to 2TB in size
