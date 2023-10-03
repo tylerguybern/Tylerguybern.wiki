@@ -1,2 +1,1 @@
-Tool 1: The tool I used was whois which I used to find (youtube.com), whois helps to figure out the registration record for whatever it is we are specifically looking for, in my case it was youtube. Its can help to identify who owns a specific domain and how to possibly, if possible, get into tact with them.
-Tool 2: The second tool I used was RAMMap, which is to help gain the understanding how how Windows will manage its own memory. It can be helpful to analyze its application usage based off memory within the windows that is being used.
+[Journal Entry‐ System Administration Tools #1.docx](https://github.com/tylerguybern/Tylerguybern/files/12795385/Journal.Entry.System.Administration.Tools.1.docx)
