@@ -1,0 +1,1 @@
+[Reading Journal- Chapter 12 Computer Design and Troubleshooting.docx](https://github.com/tylerguybern/Tylerguybern/files/12806576/Reading.Journal-.Chapter.12.Computer.Design.and.Troubleshooting.docx)
