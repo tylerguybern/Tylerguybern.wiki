@@ -1,0 +1,4 @@
+For this lab I actually had some moments where I was pretty confused, to start in the objective it said be prepared to start your Ubuntu VM. I think I must've read it wrong because i started to do the steps of the lab in terminal rather than In windows VM through the command prompt. 
+I think that most of my issue actually came from using terminal instead because once I realized I was supposed to be using command it made the lab go much smoother. 
+Another Part of the lab that was confusing that I think I did wrong was with Deliverable 9; which asked to show access to Ubuntu web page through windows VM, I did all the steps it had asked but for some reason I felt that in a way I had done it incorrectly. Especially, once I did the command for Deliverable 10 I had no results. 
+The rest of the lab I was able to understand with identifying the IP addresses on my Vms and being able to ping the location of the IP. 
