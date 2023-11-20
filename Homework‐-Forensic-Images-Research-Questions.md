@@ -9,4 +9,4 @@ Raw forensic image format is a way for photographers to contain certain amounts 
 
 Question-3: What is a write-blocker and how is it used during imaging a hard disk?
 
- 
+A write blocked is a unique tool used with helping to prevent from unknown users from gaining access to certain data. It allows for read only access that helps with the users from compromising the information being presented. It also is helpful with making sure that the drive cannot be obtained by the user when this mode is activated. It is used during imaging a hard disk by investigators so that when they are being examined it prevents any data from the disk to the user that is viewing the data from allows a data write to occur. It almost acts as a middle man so that certain information cannot be obtained.
